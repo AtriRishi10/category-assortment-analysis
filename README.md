@@ -31,7 +31,7 @@ Units sold were used instead of revenue, and assumptions are stated below.
 | C-class products (last 5% of units) | 25,636 (63.8%) |
 | Tier 1 review list | 7,228 products, 18.0% of range, 0.38% of volume |
 | Produce + dairy eggs | about 12% of products, about 46% of units |
-| Perishables flags | 817 OK, 189 Watch, 1 Wastage risk |
+| Perishables flags | 817 OK, 188 Watch, 2 Wastage risk |
 
 Bundle ideas: limes + cilantro, onion + garlic, berry pack, string cheese + hummus.
 
